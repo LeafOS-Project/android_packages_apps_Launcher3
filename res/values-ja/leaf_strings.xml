@@ -1,2 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="pause_apps_dialog_title">%1$s を一時停止しますか？</string>
+    <string name="paused_apps_drop_target_label">アプリを一時停止</string>
+    <string name="pref_dt_gesture_title">ダブルタップジェスチャー</string>
+    <string name="allow_wallpaper_zooming">壁紙の拡大</string>
+    <string name="paused_apps_dialog_message">%1$s をランチャーから直接的に一時停止しました</string>
+    <string name="allow_wallpaper_zooming_summary">ドロワーや最近使ったアプリの使用時に壁紙を拡大または縮小します</string>
+    <string name="action_lens">レンズ</string>
+    <string name="pause">一時停止</string>
+    <string name="pref_dt_gesture_summary">空のスペース上でダブルタップすると消灯します</string>
+    <string name="pause_apps_dialog_message">%1$s の通知を一時停止しています</string>
+    <string name="paused_apps_dialog_title">アプリは一時停止中</string>
+</resources>
