@@ -1,2 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="pause_apps_dialog_title">Пауза %1$s?</string>
+    <string name="paused_apps_drop_target_label">Призупинити додаток</string>
+    <string name="pref_dt_gesture_title">Жест подвійного дотику</string>
+    <string name="allow_wallpaper_zooming">Масштабування шпалер</string>
+    <string name="paused_apps_dialog_message">%1$s було поставлено на паузу напряму з лаунчеру</string>
+    <string name="allow_wallpaper_zooming_summary">Змінюйте масштабування шпалер під час використання списку додатків або нещодавніх</string>
+    <string name="action_lens">Об\'єктив</string>
+    <string name="pause">Пауза</string>
+    <string name="pref_dt_gesture_summary">Двічі торкніться порожнього місця для вимкнення живлення</string>
+    <string name="pause_apps_dialog_message">Сповіщення для %1$s будуть призупинені</string>
+    <string name="paused_apps_dialog_title">Додаток призупинено</string>
+</resources>
