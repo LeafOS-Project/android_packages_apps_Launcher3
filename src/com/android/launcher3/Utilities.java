@@ -845,22 +845,6 @@ public final class Utilities {
         }
     }
 
-    /** Encapsulates two flag checks into a single one. */
-    public static boolean enableSupportForArchiving() {
-        return Flags.enableSupportForArchiving()
-                || getSystemProperty("pm.archiving.enabled", "false").equals("true");
-    }
-
-    public static void restart(final Context context) {
-        MODEL_EXECUTOR.execute(() -> {
-            try {
-                Thread.sleep(WAIT_BEFORE_RESTART);
-            } catch (Exception ignored) {
-            }
-            android.os.Process.killProcess(android.os.Process.myPid());
-        });
-    }
-
     public static boolean isGSAEnabled(Context context) {
         try {
             return context.getPackageManager().getApplicationInfo(GSA_PACKAGE, 0).enabled;
